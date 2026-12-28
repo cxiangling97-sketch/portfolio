@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f8f8">
+  <title>Portfolio · 个人作品集</title>
+  <link rel="stylesheet" href="./styles.css?v=resume-home-1">
+</head>
+<body>
+  <a class="skip" href="#navigation">跳至网站导航</a>
+  <div id="preview-bar" hidden>
+    <span>正在查看本地保存版本</span>
+    <button id="back-editor" type="button">返回编辑</button>
+  </div>
+  <main id="site">
+    <section id="home" class="hero" aria-label="作品集首页">
+      <div class="hero-stage">
+        <div class="hero-lettering" id="lettering"></div>
+        <div class="hero-actions" id="hero-actions"></div>
+        <button class="flower" id="flower" type="button" aria-label="试听花朵哼声">
+          <img id="flower-image"  alt="粉色花朵吉祥物">
+          <span class="sound-hint" id="sound-hint" aria-hidden="true">♫ 试听哼声</span>
+        </button>
+      </div>
+    </section>
+    <nav id="navigation" class="navigation" aria-label="网站导航">
+      <div class="nav-inner">
+        <a href="#home" class="nav-brand">Portfolio<span>✳</span></a>
+        <button id="menu-toggle" class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links">☰ <span>菜单</span></button>
+        <div id="nav-links" class="nav-links">
+          <a href="#home">首页</a><a href="#resume">简历</a><a href="#work">作品</a><a href="#about">关于</a><a href="#contact">联系</a>
+        </div>
+      </div>
+    </nav>
+    <section id="resume" class="home-resume-section" aria-label="个人简历">
+      <div class="home-resume-frame">
+        <img class="home-resume-image" src="./assets/resume-full-v2.jpg" alt="个人简历完整页面" width="1920" height="3448" decoding="async">
+      </div>
+    </section>
+    <section id="work" class="section work-section">
+      <div class="section-inner">
+        <div class="section-heading"><div><span class="eyebrow">SELECTED WORK</span><h2>精选作品</h2></div><span id="work-count" class="count"></span></div>
+        <div id="filters" class="filters"></div>
+        <div id="projects" class="project-grid"></div>
+      </div>
+    </section>
+    <section id="about" class="section about-section">
+      <div class="section-inner about-layout">
+        <div class="about-text"><span class="eyebrow">ABOUT</span><h2>关于我</h2><p id="about-copy"></p></div>
+        <div class="about-flower" aria-hidden="true">
+          <img src="./assets/about-flower-2.png" alt="" width="900" height="458" decoding="async">
+          <span class="eyes flower-eyes">
+            <i class="eye flower-eye-left"><i class="pupil"></i></i>
+            <i class="eye flower-eye-right"><i class="pupil"></i></i>
+          </span>
+        </div>
+      </div>
+    </section>
+    <section id="contact" class="section contact-section">
+      <div class="section-inner"><span class="eyebrow">CONTACT</span><h2>保持联系</h2><div id="contact-actions" class="contact-actions"></div></div>
+    </section>
+  </main>
+  <dialog id="project-dialog" aria-labelledby="detail-title">
+    <div class="detail-toolbar">
+      <button id="detail-music-toggle" type="button" hidden>播放背景音乐</button>
+      <button id="close-detail" type="button" autofocus>关闭项目 ×</button>
+    </div>
+    <article id="project-detail"></article>
+  </dialog>
+  <audio id="hum" preload="none"></audio>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="./app.js?v=resume-home-1"></script>
+</body>
+</html>

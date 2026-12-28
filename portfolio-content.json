@@ -1,0 +1,244 @@
+{
+  "title": "Portfolio",
+  "useArtwork": true,
+  "lettering": "./assets/hero-lettering.png",
+  "flower": "./assets/hero-flower.png",
+  "sound": "./assets/published/4959ba13ca6b8f6622554afb.mp3",
+  "soundEnabled": true,
+  "email": "2322846251@qq.com",
+  "resume": "",
+  "about": "这里是我的个人作品集。欢迎浏览我的设计作品，也欢迎通过邮箱与我联系。",
+  "projects": [
+    {
+      "id": "sample-flower",
+      "title": "跨境电商",
+      "category": "电商设计",
+      "summary": "一套关于宠物喂食器的跨境详情页",
+      "image": "./assets/published/2b6171435744e5af3e7b0a97.jpg",
+      "published": true,
+      "coverImage": "./assets/published/2be7551dedb2a12449cfa347.webp",
+      "detailImage": "./assets/published/2b6171435744e5af3e7b0a97.jpg",
+      "coverMobile": "./assets/optimized/2be7551dedb2a124-cover-mobile.jpg",
+      "detailVariants": {
+        "mobile": [
+          {
+            "src": "./assets/optimized/2b6171435744e5af-mobile-01.jpg",
+            "width": 900,
+            "height": 1069
+          },
+          {
+            "src": "./assets/optimized/2b6171435744e5af-mobile-02.jpg",
+            "width": 900,
+            "height": 1069
+          },
+          {
+            "src": "./assets/optimized/2b6171435744e5af-mobile-03.jpg",
+            "width": 900,
+            "height": 1069
+          },
+          {
+            "src": "./assets/optimized/2b6171435744e5af-mobile-04.jpg",
+            "width": 900,
+            "height": 1069
+          },
+          {
+            "src": "./assets/optimized/2b6171435744e5af-mobile-05.jpg",
+            "width": 900,
+            "height": 1069
+          },
+          {
+            "src": "./assets/optimized/2b6171435744e5af-mobile-06.jpg",
+            "width": 900,
+            "height": 1069
+          }
+        ],
+        "desktop": [
+          {
+            "src": "./assets/optimized/2b6171435744e5af-desktop-01.jpg",
+            "width": 1600,
+            "height": 1900
+          },
+          {
+            "src": "./assets/optimized/2b6171435744e5af-desktop-02.jpg",
+            "width": 1600,
+            "height": 1901
+          },
+          {
+            "src": "./assets/optimized/2b6171435744e5af-desktop-03.jpg",
+            "width": 1600,
+            "height": 1901
+          },
+          {
+            "src": "./assets/optimized/2b6171435744e5af-desktop-04.jpg",
+            "width": 1600,
+            "height": 1900
+          },
+          {
+            "src": "./assets/optimized/2b6171435744e5af-desktop-05.jpg",
+            "width": 1600,
+            "height": 1900
+          },
+          {
+            "src": "./assets/optimized/2b6171435744e5af-desktop-06.jpg",
+            "width": 1600,
+            "height": 1901
+          }
+        ]
+      }
+    },
+    {
+      "id": "sample-type",
+      "title": "面霜",
+      "category": "社媒宣传",
+      "summary": "社媒宣传图",
+      "image": "./assets/published/d1477d3a5ebd6e739d5a07ce.jpg",
+      "published": true,
+      "coverImage": "./assets/published/36f906d6fa91639502b091f6.webp",
+      "detailImage": "./assets/published/d1477d3a5ebd6e739d5a07ce.jpg",
+      "coverMobile": "./assets/optimized/36f906d6fa916395-cover-mobile.jpg",
+      "detailVariants": {
+        "mobile": [
+          {
+            "src": "./assets/optimized/d1477d3a5ebd6e73-mobile-01.jpg",
+            "width": 900,
+            "height": 1045
+          },
+          {
+            "src": "./assets/optimized/d1477d3a5ebd6e73-mobile-02.jpg",
+            "width": 900,
+            "height": 1045
+          },
+          {
+            "src": "./assets/optimized/d1477d3a5ebd6e73-mobile-03.jpg",
+            "width": 900,
+            "height": 1045
+          },
+          {
+            "src": "./assets/optimized/d1477d3a5ebd6e73-mobile-04.jpg",
+            "width": 900,
+            "height": 1045
+          },
+          {
+            "src": "./assets/optimized/d1477d3a5ebd6e73-mobile-05.jpg",
+            "width": 900,
+            "height": 1045
+          }
+        ],
+        "desktop": [
+          {
+            "src": "./assets/optimized/d1477d3a5ebd6e73-desktop-01.jpg",
+            "width": 1600,
+            "height": 1858
+          },
+          {
+            "src": "./assets/optimized/d1477d3a5ebd6e73-desktop-02.jpg",
+            "width": 1600,
+            "height": 1858
+          },
+          {
+            "src": "./assets/optimized/d1477d3a5ebd6e73-desktop-03.jpg",
+            "width": 1600,
+            "height": 1858
+          },
+          {
+            "src": "./assets/optimized/d1477d3a5ebd6e73-desktop-04.jpg",
+            "width": 1600,
+            "height": 1858
+          },
+          {
+            "src": "./assets/optimized/d1477d3a5ebd6e73-desktop-05.jpg",
+            "width": 1600,
+            "height": 1858
+          }
+        ]
+      }
+    },
+    {
+      "id": "04d0545f-6031-4f67-ad5c-9eb1d952842a",
+      "title": "Popi",
+      "category": "品牌设计",
+      "summary": "儿童玩具品牌设计",
+      "image": "./assets/published/5e453c03b4b8470a261ad602.jpg",
+      "published": true,
+      "coverImage": "./assets/published/823aa670cada4f986d39d29b.webp",
+      "detailImage": "./assets/published/5e453c03b4b8470a261ad602.jpg",
+      "coverMobile": "./assets/optimized/823aa670cada4f98-cover-mobile.jpg",
+      "detailVariants": {
+        "mobile": [
+          {
+            "src": "./assets/optimized/5e453c03b4b8470a-mobile-01.jpg",
+            "width": 900,
+            "height": 1045
+          },
+          {
+            "src": "./assets/optimized/5e453c03b4b8470a-mobile-02.jpg",
+            "width": 900,
+            "height": 1045
+          },
+          {
+            "src": "./assets/optimized/5e453c03b4b8470a-mobile-03.jpg",
+            "width": 900,
+            "height": 1045
+          },
+          {
+            "src": "./assets/optimized/5e453c03b4b8470a-mobile-04.jpg",
+            "width": 900,
+            "height": 1045
+          },
+          {
+            "src": "./assets/optimized/5e453c03b4b8470a-mobile-05.jpg",
+            "width": 900,
+            "height": 1045
+          }
+        ],
+        "desktop": [
+          {
+            "src": "./assets/optimized/5e453c03b4b8470a-desktop-01.jpg",
+            "width": 1600,
+            "height": 1858
+          },
+          {
+            "src": "./assets/optimized/5e453c03b4b8470a-desktop-02.jpg",
+            "width": 1600,
+            "height": 1858
+          },
+          {
+            "src": "./assets/optimized/5e453c03b4b8470a-desktop-03.jpg",
+            "width": 1600,
+            "height": 1858
+          },
+          {
+            "src": "./assets/optimized/5e453c03b4b8470a-desktop-04.jpg",
+            "width": 1600,
+            "height": 1858
+          },
+          {
+            "src": "./assets/optimized/5e453c03b4b8470a-desktop-05.jpg",
+            "width": 1600,
+            "height": 1858
+          }
+        ]
+      }
+    }
+  ],
+  "originalLettering": false,
+  "soundRevision": 2,
+  "resumeCards": [
+    {
+      "title": "工作经历",
+      "body": "2022.07 – 2022.09　　藤川卫浴｜美工\n负责淘宝电商主图、详情页视觉设计，产出小红书种草推广图文。\n\n2023.03 – 2023.05　　爱你科技｜美工\n负责店铺活动视觉装修，对接运营团队，落地新品上新配套视觉素材。\n\n2023.06 – 2024.06　　倍斯特有限公司｜视觉设计师\n独立完成多品类产品视觉设计，对接销售需求，制作精铺模式商品素材。\n\n2024.06 – 2026.10　　展扬电子商务有限公司｜视觉设计师\n独立负责 Etsy 跨境平台多品类产品视觉，完成产品拍摄、精修、主图、场景图等全套上架视觉物料，适配海外平台审美规范。"
+    },
+    {
+      "title": "技能特长",
+      "body": "平面设计:精通PS,熟练使用llustrator(基础),擅长产品精修、白底图、A+页面、\n主图详情页、海报、二创视觉排版\n视频动态:掌握剪映、PR、AE,可独立完成产品短视频剪辑、简单动效、图文二创、\n短视频封面制作\n拍摄能力:具备基础产品实拍能力,静物拍摄、原图前期把控,配合后期修图出图\n其他:熟悉电商平台视觉规范(亚马逊、Etsy等),了解AI绘图提示词、素材整理、\n版本归档\nAI工具与跨领域应用：对AI工具保持持续学习和实践，能够熟练使用GPT、DeepSeek等主流模型，并根据不同任务选择合适的工具。尝试将AI应用于图片创作、网站搭建、小程序开发及Blender三维建模等场景，具备较强的工具学习能力、动手实践能力和跨领域应用意识。能够主动探索AI工具在实际设计工作中的应用，并将其转化为可落地的创作成果。"
+    },
+    {
+      "title": "综合评价",
+      "body": "具备 3 年以上电商视觉设计经验，覆盖国内电商与 Etsy 跨境平台，能够独立完成从产品拍摄、精修到主图、详情页、场景图及短视频的全流程视觉制作。熟悉电商平台视觉规范，能够结合产品卖点、目标用户审美及运营需求制定视觉方案，具备良好的审美判断、执行能力与跨部门协作能力。\n\n熟练使用 Photoshop、llustrator、剪映、Premiere、After Effects 等工具，具备平面设计、视频剪辑及产品实拍能力。积极运用 GPT、DeepSeek 等 AI 工具辅助创意构思与内容制作，并持续探索 AI 在网站搭建、小程序开发及 Blender 三维建模中的应用。兼具设计思维与运营意识，能够从商品展示、内容推广和用户体验等角度优化视觉表达，推动创意落地。"
+    }
+  ],
+  "resumePortrait": "./assets/published/1bc8519e10bc512288e2133e.jpg",
+  "letteringMobile": "./assets/optimized/97b3af87a4fa0b69-lettering-mobile.png",
+  "flowerMobile": "./assets/optimized/c6c4eaaa356a1d82-flower-mobile.png",
+  "resumePortraitMobile": "./assets/optimized/1bc8519e10bc5122-resumePortrait-mobile.jpg"
+}
