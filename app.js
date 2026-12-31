@@ -263,13 +263,16 @@ function renderProjects() {
         const source = mobile ? `<source media="(max-width: 767px)" srcset="${escapeHTML(mobile.src)}" width="${Number(mobile.width)}" height="${Number(mobile.height)}">` : '';
         return `<picture class="detail-piece">${source}<img class="detail-image" src="${escapeHTML(piece.src)}" width="${Number(piece.width)}" height="${Number(piece.height)}" loading="${i ? 'lazy' : 'eager'}" decoding="async" alt="${escapeHTML(p.title)}详情第 ${i + 1} 段"></picture>`;
       }).join('') : detail ? `<img class="detail-image" src="${escapeHTML(detail)}" alt="${escapeHTML(p.title)}完整作品详情图" decoding="async">` : '';
-      $('#project-detail').innerHTML = `<header class="detail-heading">
+      const videoMarkup = Array.isArray(p.videos) ? `<div class="editing-video-list">${p.videos.map(video => `<video class="editing-video-player" controls playsinline preload="metadata"><source src="${escapeHTML(video.src)}">抱歉，当前浏览器无法播放此视频。</video>`).join('')}</div>` : '';
+      $('#project-detail').innerHTML = Array.isArray(p.videos) ? videoMarkup : `<header class="detail-heading">
         <p class="eyebrow">${escapeHTML(p.category)}</p>
         <h2 id="detail-title">${escapeHTML(p.title)}</h2>
         <p class="detail-summary">${escapeHTML(p.summary)}</p>
       </header>
       ${detailMarkup}`;
       const dialog=$('#project-dialog');
+      if (Array.isArray(p.videos)) dialog.setAttribute('aria-label', p.title);
+      else dialog.removeAttribute('aria-label');
       projectMotion.open(b, () => {
         dialog.showModal();
         dialog.scrollTop=0;

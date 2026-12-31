@@ -219,6 +219,25 @@
           }
         ]
       }
+    },
+    {
+      "id": "editing-project",
+      "title": "剪辑作品",
+      "category": "剪辑项目",
+      "summary": "两支口播视频剪辑作品",
+      "image": "./assets/published/editing-project-01-cover.jpg",
+      "coverImage": "./assets/published/editing-project-01-cover.jpg",
+      "published": true,
+      "videos": [
+        {
+          "title": "口播一",
+          "src": "./assets/published/editing-project-01.mp4"
+        },
+        {
+          "title": "口播二",
+          "src": "./assets/published/editing-project-02.mp4"
+        }
+      ]
     }
   ],
   "originalLettering": false,

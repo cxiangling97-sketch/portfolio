@@ -336,3 +336,6 @@ body:has(#resume-view[open]){overflow:hidden}
 .home-resume-section{background:#f5e7c4;padding:0;overflow:hidden}
 .home-resume-frame{width:100%;max-width:1920px;margin:0 auto}
 .home-resume-image{display:block;width:100%;height:auto}
+
+.editing-video-list{width:100%;margin:0 auto;padding:0;display:grid;gap:clamp(14px,2.5vw,28px)}
+.editing-video-player{display:block;width:min(100%,900px);max-height:82vh;margin-inline:auto;background:#111;border-radius:18px;object-fit:contain}
