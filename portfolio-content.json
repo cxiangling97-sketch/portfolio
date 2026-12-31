@@ -16,75 +16,8 @@
       "summary": "一套关于宠物喂食器的跨境详情页",
       "image": "./assets/published/2b6171435744e5af3e7b0a97.jpg",
       "published": true,
-      "coverImage": "./assets/published/2be7551dedb2a12449cfa347.webp",
-      "detailImage": "./assets/published/2b6171435744e5af3e7b0a97.jpg",
-      "coverMobile": "./assets/optimized/2be7551dedb2a124-cover-mobile.jpg",
-      "detailVariants": {
-        "mobile": [
-          {
-            "src": "./assets/optimized/2b6171435744e5af-mobile-01.jpg",
-            "width": 900,
-            "height": 1069
-          },
-          {
-            "src": "./assets/optimized/2b6171435744e5af-mobile-02.jpg",
-            "width": 900,
-            "height": 1069
-          },
-          {
-            "src": "./assets/optimized/2b6171435744e5af-mobile-03.jpg",
-            "width": 900,
-            "height": 1069
-          },
-          {
-            "src": "./assets/optimized/2b6171435744e5af-mobile-04.jpg",
-            "width": 900,
-            "height": 1069
-          },
-          {
-            "src": "./assets/optimized/2b6171435744e5af-mobile-05.jpg",
-            "width": 900,
-            "height": 1069
-          },
-          {
-            "src": "./assets/optimized/2b6171435744e5af-mobile-06.jpg",
-            "width": 900,
-            "height": 1069
-          }
-        ],
-        "desktop": [
-          {
-            "src": "./assets/optimized/2b6171435744e5af-desktop-01.jpg",
-            "width": 1600,
-            "height": 1900
-          },
-          {
-            "src": "./assets/optimized/2b6171435744e5af-desktop-02.jpg",
-            "width": 1600,
-            "height": 1901
-          },
-          {
-            "src": "./assets/optimized/2b6171435744e5af-desktop-03.jpg",
-            "width": 1600,
-            "height": 1901
-          },
-          {
-            "src": "./assets/optimized/2b6171435744e5af-desktop-04.jpg",
-            "width": 1600,
-            "height": 1900
-          },
-          {
-            "src": "./assets/optimized/2b6171435744e5af-desktop-05.jpg",
-            "width": 1600,
-            "height": 1900
-          },
-          {
-            "src": "./assets/optimized/2b6171435744e5af-desktop-06.jpg",
-            "width": 1600,
-            "height": 1901
-          }
-        ]
-      }
+      "coverImage": "./assets/optimized/2b6171435744e5af-card.jpg",
+      "detailImage": "./assets/published/2b6171435744e5af3e7b0a97.jpg"
     },
     {
       "id": "sample-type",
